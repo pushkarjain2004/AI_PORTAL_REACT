@@ -1,8 +1,3 @@
-# React Jobs Project (YouTube)
-
-This is the jobs listing project from the [YouTube crash course](https://youtu.be/LDB4uaJ87e0).
-
-<img src="public/screen.png" />
 
 ## Usage
 
@@ -30,14 +25,3 @@ React will run on http://localhost:3000
 npm run dev
 ```
 
-### Build for Production
-
-```bash
-npm run build
-```
-
-### Preview Production Build
-
-```bash
-npm run preview
-```
